@@ -5,6 +5,7 @@
 
 #include <iostream>
 
+
 void TempConverter() {
     float tempCelcius;
     float tempFahrenheit;
@@ -12,7 +13,7 @@ void TempConverter() {
     std::cout << "Enter your temperature in celsius ";
     std::cin >> tempCelcius;
 // Do the calculation
-    tempFahrenheit = (9 / 5) * tempCelcius + 32;
+    tempFahrenheit = (9.00/5.00) * tempCelcius + 32;
 // Print the converted temperature
     std::cout << tempCelcius <<
     " celcius to fahrenheit is " << tempFahrenheit << "\n";
